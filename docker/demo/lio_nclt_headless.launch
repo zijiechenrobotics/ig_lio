@@ -1,0 +1,5 @@
+<launch>
+    <!-- launch/lio_nclt.launch without RViz: same parameters (config/nclt.yaml), node only -->
+    <rosparam command="load" file="$(find ig_lio)/config/nclt.yaml" />
+    <node pkg="ig_lio" type="ig_lio_node" name="ig_lio_node" output="screen" required="true" />
+</launch>
